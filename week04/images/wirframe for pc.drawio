@@ -1,0 +1,73 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="VGRFJ1A0krJOTHiZaySG">
+    <mxGraphModel dx="3365" dy="2443" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="1180" width="2330" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 38px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Main Title&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="2330" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Hero Text: Welcome to the page&lt;/font&gt;" vertex="1">
+          <mxGeometry height="450" width="1113.75" x="35" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Ohm&#39;s Law Diagram Box&lt;/font&gt;" vertex="1">
+          <mxGeometry height="450" width="1125" x="1190" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Standard Footer content - copyright - name- locatiopn Last modified&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="2330" x="7" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;Resistor card&lt;/font&gt;" vertex="1">
+          <mxGeometry height="350" width="560" x="120" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;Battery Card&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="593.5" x="871" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;Voltmeter Card&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="577.5" x="1660" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-12" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="123" width="123" x="338.5" y="747" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-13" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="123" width="123" x="1110.5" y="747" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-14" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="123" width="123" x="1887.25" y="747" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-15" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="50" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Home&lt;/font&gt;" vertex="1">
+          <mxGeometry height="123" width="220" x="1340" y="29.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Components&lt;/font&gt;" vertex="1">
+          <mxGeometry height="123" width="220" x="1590" y="29.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Calculator&lt;/font&gt;" vertex="1">
+          <mxGeometry height="123" width="220" x="1840" y="28.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;About&lt;/font&gt;" vertex="1">
+          <mxGeometry height="123" width="220" x="2095" y="28.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Call to action&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="540" x="100" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-21" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="50" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-22" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" value="" vertex="1">
+          <mxGeometry height="123" width="123" x="338.5" y="747" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-23" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" value="" vertex="1">
+          <mxGeometry height="123" width="123" x="1110.5" y="747" as="geometry" />
+        </mxCell>
+        <mxCell id="WA70-Lzem86MPwPTs4Ow-24" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" value="" vertex="1">
+          <mxGeometry height="123" width="123" x="1887.25" y="747" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,64 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="kGMduv8_JClLXatrcrKi">
+    <mxGraphModel dx="1613" dy="1171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="820" x="3" y="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;font style=&quot;font-size: 38px;&quot; face=&quot;Times New Roman&quot;&gt;Logo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="20" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-4" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Menu&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="690" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 38px;&quot; face=&quot;Times New Roman&quot;&gt;Place Title&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="460" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="1049" width="820" x="3" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;line-height: 130%;&quot;&gt;&lt;font style=&quot;font-size: 35px; line-height: 130%;&quot;&gt;Hero Banner&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px; line-height: 130%;&quot;&gt;Welcome to the page&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px; line-height: 130%;&quot;&gt;Short body text&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="290" width="800" x="10" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Component Card&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="800" x="14" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Standart Footer content - copyright - name- location - Last modified Date" vertex="1">
+          <mxGeometry height="50" width="800" x="12" y="1116" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Introduction box&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="800" x="10" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Stacked Component Card&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="800" x="13" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 38px;&quot;&gt;Component Card&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="800" x="10" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;Call to action&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="183" x="320.5" y="379" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-15" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;opacity=60;opacityGroup=1;" value="" vertex="1">
+          <mxGeometry height="249" width="770" x="30" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-16" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;opacity=40;opacityGroup=1;" value="" vertex="1">
+          <mxGeometry height="109" width="90" x="45" y="16.5" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-17" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="60" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-18" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="60" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-19" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="60" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="N7Le9IBiwHW_Ztj-DUQN-20" parent="1" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="60" y="1000" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
