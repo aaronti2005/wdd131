@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review</title>
+    <meta name="author" content="Aaron Stick Martinez Zambrano">
+    <meta name="description" content="This is web page to use the best practice of forms and different layout with CSS and JS to add special functions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+    <link href="styles/form.css" rel="stylesheet">
+    <script src="scripts/form.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Product Review</h1>
+</header>
+
+<main>
+    <form method="get" action="review.html">
+        <fieldset>
+            <label>Product Name
+                <select name="product" id="product" required>
+                    <option value="" disabled selected>Select a Product ...&#9662;</option>
+                </select>
+            </label>
+
+            <div class="title">Overall Rating</div>
+            <div class="stars-group">
+                <div class="star">
+                    <label for="star1">&star;</label>
+                    <input type="radio" id="star1" name="rating" value="1" required>
+                </div>
+                <div class="star">
+                    <label for="star2">&star;&star;</label>
+                    <input type="radio" id="star2" name="rating" value="2" required>
+                </div>
+                <div class="star">
+                    <label for="star3">&star;&star;&star;</label>
+                    <input type="radio" id="star3" name="rating" value="3" required>
+                </div>
+                <div class="star">
+                    <label for="star4">&star;&star;&star;&star;</label>
+                    <input type="radio" id="star4" name="rating" value="4" required>
+                </div>
+                <div class="star">
+                    <label for="star5">&star;&star;&star;&star;&star;</label>
+                    <input type="radio" id="star5" name="rating" value="5" required>
+                </div>
+            </div>
+
+            <label>Date of Installation<input type="date" id="installation" name="installation" required></label>
+
+            <div class="title">Which features did you find useful in the product?
+                <span class="subnote">(Check all that apply)</span>
+            </div>
+            <label class="features"><input type="checkbox" name="durability" id="durability" value="yes">Durability</label>
+            <label class="features"><input type="checkbox" name="use" id="use" value="yes">Ease of Use</label>
+            <label class="features"><input type="checkbox" name="performance" id="performance" value="yes">Performance</label>
+            <label class="features"><input type="checkbox" name="design" id="design" value="yes">Design</label>
+
+            <label>Written Review 
+                <span class="optional">(Optional)</span>
+                <textarea id="review" name="review"></textarea>
+            </label>
+
+            <label>Your Name 
+                <span class="optional">(Optional)</span>
+                <input type="text" id="name" name="name">
+            </label>
+        
+            <input type="submit" value="Post Review">
+        </fieldset>
+    </form>
+</main>
+<footer>
+    <p>&copy; <span id="currentyear"></span> ❇️Aaron Stick Martinez Zambrano❇️ Ecuador</p>
+    <p id="lastModified"></p>
+</footer>    
+</body>
+</html>
