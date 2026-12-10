@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectricFun</title>
+    <meta name="author" content="Aaron Stick Martinez Zambrano">
+    <meta name="description" content="ElectricFun helps kids ages 7 to 12 explore basic electronic components, electrical units, and simple calculations through clear, kid-friendly concepts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/ElectricFun.css">
+    <link rel="stylesheet" href="styles/ElectricFun-large.css">
+    <script src="scripts/ElectricFun.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="header">
+            <img src="images/electric-logo.svg" alt="ElectricFun volt meter logo" width="100" height="100">
+            <span>ElectricFun</span>
+        </a>
+        <button id="menu" type="button"></button>
+        <nav>
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="projects.html">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <picture>
+                <source srcset="images/hero-large.webp" media="(min-width: 1000px)" width="1300" height="720">
+                <source srcset="images/hero-medium.webp" media="(min-width: 700px)" width="1114" height="625">
+                <img src="images/hero-small.webp" alt="Electronic components and sensors for learning basic circuits" width="600" height="750">
+            </picture>
+            <div class="hero-content">
+                <h1>Discover How Electricity Works</h1>
+                <p>Explore basic electronic components, volts, amps, and ohms made easy for young inventors ages 7 to 12.</p>
+                <a href="#components-section" class="btn-primary">Start Exploring</a>
+            </div>
+        </section>
+
+        <section id="components-section" class="components-section">
+            <div class="section-header">
+                <h2>Basic Components and Units</h2>
+                <p>Learn what each part does and which unit measures it.</p>
+                <div id="filter-buttons" class="filter-buttons"></div>
+            </div>
+            <div id="components-container" class="components-grid"></div>
+        </section>
+
+        <section class="calculator-cta">
+            <h2>Ready to Test Your Circuit Math?</h2>
+            <p>Use our simple calculator to see how voltage, resistance, and current connect.</p>
+            <a href="calculator.html" class="btn-secondary">Open Calculator</a>
+        </section>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> ❇️Aaron Stick Martinez Zambrano❇️ Ecuador</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>

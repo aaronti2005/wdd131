@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starter Projects and Circuits | ElectricFun</title>
+    <meta name="author" content="Aaron Stick Martinez Zambrano">
+    <meta name="description" content="Explore safe, beginner-friendly electronic circuit projects and ideas for kids ages 7 to 12 on ElectricFun.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/ElectricFun.css">
+    <link rel="stylesheet" href="styles/ElectricFun-large.css">
+    <script src="scripts/ElectricFun.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="header">
+            <img src="images/electric-logo.svg" alt="ElectricFun volt meter logo" width="100" height="100">
+            <span>ElectricFun</span>
+        </a>
+        <button id="menu" type="button"></button>
+        <nav>
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="projects-intro">
+            <h1>Starter Circuits and Fun Projects</h1>
+            <p>Try simple, low-voltage circuit ideas made for young learners ages 7 to 12. Always use safe low-voltage batteries and ask an adult when building real circuits.</p>
+        </section>
+
+        <section class="projects-section">
+            <div class="section-header">
+                <h2>Beginner Circuit Ideas</h2>
+                <p>Pick a starter circuit to see what parts it uses and what you learn.</p>
+                <div id="project-filters" class="filter-buttons"></div>
+            </div>
+
+            <div id="projects-container" class="components-grid">
+                <article class="component-card">
+                    <span class="unit-badge">Volts (V) and Ohms (Ω)</span>
+                    <h3>Glowing LED with Safety Resistor</h3>
+                    <p>Connect a small battery, a resistor, and an LED so current flows safely without burning out the light.</p>
+                    <p><strong>Parts:</strong> Battery pack, resistor, LED, jumper wires.</p>
+                </article>
+
+                <article class="component-card">
+                    <span class="unit-badge">Switch Control</span>
+                    <h3>Simple Light Switch Loop</h3>
+                    <p>See how opening and closing a switch turns a circuit on and off just like a room lamp.</p>
+                    <p><strong>Parts:</strong> Battery, push or toggle switch, LED or mini bulb.</p>
+                </article>
+
+                <article class="component-card">
+                    <span class="unit-badge">Variable Resistance</span>
+                    <h3>Brightness Dial with Potentiometer</h3>
+                    <p>Turn a knob to change resistance in the path and watch how the light changes.</p>
+                    <p><strong>Parts:</strong> Low-voltage battery, potentiometer, LED, wires.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> ❇️Aaron Stick Martinez Zambrano❇️ Ecuador</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

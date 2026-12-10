@@ -1,0 +1,347 @@
+:root {
+    --primary-color: #1e3a8a;
+    --accent-color: #facc15;
+    --background-color: #97D8C4;
+    --text-color: #0F172A;
+    --surface-color: #FFFFFF;
+    --surface-soft: #F8FAFC;
+    --font-heading: "Fredoka", sans-serif;
+    --font-body: "Nunito", sans-serif;
+}
+
+*
+{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
+}
+
+img,
+picture {
+    display: block;
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3
+{
+    font-family: var(--font-heading);
+}
+
+/* Header & Navigation */
+header {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    position: relative;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    color: var(--surface-color);
+    text-decoration: none;
+}
+
+.header img {
+    width: 58px;
+    height: auto;
+}
+
+.header span {
+    font-family: var(--font-heading);
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--surface-white);
+}
+
+#menu {
+    background: transparent;
+    border: 3px solid var(--accent-color);
+    border-radius: 8px;
+    color: var(--accent-color);
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-size: 1.7rem;
+    padding: .2rem .5rem;
+}
+
+#menu::before {
+    content: "☰";
+}
+
+#menu.open::before {
+    content: "✕";
+}
+
+nav {
+    display: none;
+    width: 100%;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--primary-color);
+    z-index: 20;
+    border-top: 1px solid var(--accent-color);
+}
+
+nav.open {
+    display: block;
+}
+
+.nav {
+    list-style: none;
+    margin: 0;
+    padding: .5rem 1rem .5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.nav a {
+    display: block;
+    color: var(--surface-color);
+    text-decoration: none;
+    font-weight: 700;
+    padding: .5rem .7rem;
+}
+
+.nav a:hover,
+.nav a.active {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+/* Main Layout */
+main {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+}
+
+.hero picture,
+.hero img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        #0F172AE0 0%,
+        #0F172A33 100%
+    );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 1.5rem;
+}
+
+.hero h1 {
+    margin: 0;
+    margin-bottom: .5rem;
+    font-size: 2rem;
+    color: var(--surface-color);
+}
+
+.hero p {
+    margin: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary,
+.filter-btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    padding: 0.75rem 1.35rem;
+    border: 2px solid var(--accent-color);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    padding: 0.75rem 1.35rem;
+    border: 2px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--text-color);
+}
+
+/* Components & Dynamic Cards */
+.components-section {
+    margin-top: 2.5rem;
+    background-color: var(--surface-soft);
+    border-radius: 18px;
+    padding: 1.5rem;
+}
+
+.section-header h2,
+.calculator-cta h2 {
+    margin-top: 0;
+    color: var(--primary-color);
+    font-size: 2rem;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.filter-btn {
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    border: 2px solid var(--primary-color);
+    padding: 0.4rem 0.9rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+.components-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.component-card {
+    background-color: var(--surface-color);
+    border-radius: 14px;
+    padding: 1.25rem;
+    border-top: 5px solid var(--accent-color);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.component-card h3 {
+    margin: 0 0 0.4rem;
+    color: var(--primary-color);
+}
+
+.component-img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    padding: 0.5rem;
+    border-radius: 10px;
+    margin-bottom: 0.85rem;
+}
+
+.unit-badge {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.6rem;
+}
+
+/* Calculator CTA */
+.calculator-cta {
+    margin-top: 2.5rem;
+    background-color: var(--surface-color);
+    border-left: 8px solid var(--accent-color);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+fieldset {
+    border: 3px solid var(--primary-color);
+    border-radius: 16px;
+    padding: 1.5rem;
+    background-color: var(--surface-color);
+}
+
+legend {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    background-color: var(--accent-color);
+    padding: 0.25rem 0.9rem;
+    border-radius: 10px;
+    border: 2px solid var(--primary-color);
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 10px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--text-color);
+    background-color: var(--surface-soft);
+}
+
+footer{
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 15px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+#lastModified{
+    color: var(--surface-color);
+}

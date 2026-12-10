@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circuit Calculator | ElectricFun</title>
+    <meta name="author" content="Aaron Stick Martinez Zambrano">
+    <meta name="description" content="Practice simple circuit calculations with volts, amps, and ohms in a kid-friendly way on ElectricFun.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/ElectricFun.css">
+    <link rel="stylesheet" href="styles/ElectricFun-large.css">
+    <script src="scripts/ElectricFun.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="header">
+            <img src="images/electric-logo.svg" alt="ElectricFun volt meter logo" width="100" height="100">
+            <span>ElectricFun</span>
+        </a>
+        <button id="menu" type="button"></button>
+        <nav>
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="calculator.html" class="active">Calculator</a></li>
+                <li><a href="projects.html">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="calculator-intro">
+            <h1>Circuit Math Helper</h1>
+            <p>Pick what you want to find out in a simple circuit and enter easy numbers to see how volts, amps, and ohms work together.</p>
+        </section>
+
+        <section class="calculator-panel">
+            <form id="circuit-form" class="calculator-form">
+                <fieldset>
+                    <legend>Calculator</legend>
+                    <div class="form-group">
+                        <label for="calc-mode">What do you want to calculate?</label>
+                        <select id="calc-mode" name="calcMode">
+                            <option value="current">Current in Amps (Voltage ÷ Resistance)</option>
+                            <option value="voltage">Voltage in Volts (Current × Resistance)</option>
+                            <option value="resistance">Resistance in Ohms (Voltage ÷ Current)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label id="first-input-label" for="first-value">Voltage (Volts - V)</label>
+                        <input type="number" id="first-value" name="first-value" placeholder="Example: 9" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label id="second-input-label" for="second-value">Resistance (Ohms - Ω)</label>
+                        <input type="number" id="second-value" name="second-value" placeholder="Example: 300" required>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Calculate</button>
+                        <button type="reset" id="clear-calc" class="btn-secondary">Clear</button>
+                    </div>
+                </fieldset>
+            </form>
+
+            <div id="calc-result" class="calc-result" aria-live="polite">
+                <h2>Your Result</h2>
+                <p id="result-output">Enter two values above and press Calculate to see your answer.</p>
+                <p id="result-explanation"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> ❇️Aaron Stick Martinez Zambrano❇️ Ecuador</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
